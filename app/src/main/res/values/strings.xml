@@ -1,0 +1,35 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">TriviaAppCulturaGeneral</string>
+
+    <!-- Label texts sing in section -->
+    <string name="Label_et">User Name</string>
+    <string name="Label_tv_category">Category</string>
+    <string name="Label_btn_sing_in">Sing in</string>
+    <string name="Label_cultura_app">Trivia App de Cultura General</string>
+
+    <!-- Labels texts Game section -->
+    <string name="Label_gamePrsentation">Game profile</string>
+    <string name="greeting_message">Hello </string>
+    <string name="Label_selected_category">Selected category: </string>
+    <string name="text_answer">Answer the following question...</string>
+    <string name="Label_btnAnswer">Reply</string>
+
+    <!-- String-Array with the categories for the Spinner -->
+    <string-array name="categories">
+        <item>Select a Category</item>
+        <item>History</item>
+        <item>Programming</item>
+        <item>Art</item>
+        <item>Cinema</item>
+        <item>Sports</item>
+    </string-array>
+
+    <!-- Individual category names to use in the code -->
+    <string name="categories_history">History</string>
+    <string name="categories_programming">Programming</string>
+    <string name="categories_art">Art</string>
+    <string name="categories_cinema">Cinema</string>
+    <string name="categories_sports">Sports</string>
+
+</resources>

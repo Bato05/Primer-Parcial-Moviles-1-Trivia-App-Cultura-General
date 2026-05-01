@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--<color name="black">#FF000000</color>-->
+
+    <!-- Colors used in the sing in section of activity 1 -->
+    <color name="ligth_blue">#B2FFFF</color> <!-- Background activity -->
+    <color name="white">#FFFFFFFF</color> <!-- Form card background -->
+    <color name="gray">#CCCCCC</color> <!-- ic_user color -->
+    <color name="dark_blue">#41a1ea</color> <!-- button sing in color -->
+
+    <!-- Color palette of the different game categories -->
+    <color name="bg_history">#FFC107</color>
+    <color name="btn_history">#FFA000</color>
+    <color name="text_history">#3E2723</color>
+
+    <color name="bg_sports">#FF9800</color>
+    <color name="btn_sports">#F57C00</color>
+    <color name="text_sports">#000000</color>
+
+    <color name="bg_art">#F44336</color>
+    <color name="btn_art">#D32F2F</color>
+    <color name="text_art">#000000</color>
+
+    <color name="bg_cinema">#E91E63</color>
+    <color name="btn_cinema">#C2185B</color>
+    <color name="text_cinema">#000000</color>
+
+    <color name="bg_programming">#4CAF50</color>
+    <color name="btn_programming">#388E3C</color>
+    <color name="text_programming">#000000</color>
+
+</resources>

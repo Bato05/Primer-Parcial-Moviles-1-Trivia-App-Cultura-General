@@ -25,11 +25,4 @@
         <item>Sports</item>
     </string-array>
 
-    <!-- Individual category names to use in the code -->
-    <string name="categories_history">History</string>
-    <string name="categories_programming">Programming</string>
-    <string name="categories_art">Art</string>
-    <string name="categories_cinema">Cinema</string>
-    <string name="categories_sports">Sports</string>
-
 </resources>

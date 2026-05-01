@@ -34,16 +34,14 @@ class GameActivity : AppCompatActivity() {
          * 2) We obtain all the values from the fields selected or entered by the user
          */
 
-        // 1. Obtenemos el nombre de usuario
+        // 1) We obtain the username
         val getName: String = intent.extras?.getString("USER_NAME").orEmpty()
         tvName.text = "${tvName.text} ${getName}"
 
-        // 2. Obtenemos la categoría seleccionada en el Spinner
+        // 2) We get the selected category in the Spinner
         val getCategory: String = intent.extras?.getString("USER_CATEGORY").orEmpty()
         tvCategory.text = "${tvCategory.text} ${getCategory}"
 
-        // 3. Evaluamos la categoría. IMPORTANTE: Los strings aquí deben ser EXACTAMENTE
-        // iguales a los definidos en tu <string-array name="categories"> en strings.xml
         val currentQuestion = when (getCategory) {
             "History" -> {
                 applyThemeToUI(
@@ -57,7 +55,7 @@ class GameActivity : AppCompatActivity() {
                     "Domingo Faustino Sarmiento",
                     "Bernardino Rivadavia",
                     "Julio Argentino Roca",
-                    2 // Respuesta correcta: Bernardino Rivadavia (índice 2)
+                    2 // Correct answer: Bernardino Rivadavia (2)
                 )
             }
             "Programming" -> {
@@ -72,7 +70,7 @@ class GameActivity : AppCompatActivity() {
                     "Orientado a Objetos",
                     "Estructurado",
                     "Lógico",
-                    1 // Respuesta correcta: Orientado a Objetos (índice 1)
+                    1 // Correct answer: Orientado a Objetos (1)
                 )
             }
             "Cinema" -> {
@@ -80,14 +78,14 @@ class GameActivity : AppCompatActivity() {
                     R.color.bg_cinema,
                     R.color.btn_cinema,
                     R.color.text_cinema,
-                    R.drawable.ic_cinema // IMPORTANTE: Cambiado a ic_cinema (antes decia ic_history)
+                    R.drawable.ic_cinema
                 )
                 Question(
                     "¿Qué película ganó el Óscar a Mejor Película en 1994?",
                     "Forrest Gump",
                     "Pulp Fiction",
                     "Sueños de libertad",
-                    1 // Respuesta correcta: Forrest Gump (índice 1)
+                    1 // Correct answer: Forrest Gump (1)
                 )
             }
             "Art" -> {
@@ -102,7 +100,7 @@ class GameActivity : AppCompatActivity() {
                     "Vincent van Gogh",
                     "Pablo picaso",
                     "Leonardo da Vinci",
-                    1 // Respuesta correcta: Vincent van Gogh (índice 1)
+                    1 // Correct answer: Vincent van Gogh (1)
                 )
             }
             "Sports" -> {
@@ -117,16 +115,15 @@ class GameActivity : AppCompatActivity() {
                     "ronaldinho",
                     "Pelé",
                     "Cafú",
-                    2 // Respuesta correcta: Pelé (índice 2)
+                    2 // Correct answer: Pelé (2)
                 )
             }
             else -> {
-                // FALLBACK: Si por alguna razón la categoría no coincide, aplicamos un tema por defecto
-                // Esto evitará que la pantalla quede "en blanco" si hay un error tipográfico.
+                // If for some reason the category does not match, we apply a default theme.
                 applyThemeToUI(
                     R.color.ligth_blue,
                     R.color.dark_blue,
-                    R.color.text_art, // Ojo, he usado black asumiendo que lo tienes, si no, usa white
+                    R.color.text_art,
                     R.drawable.ic_user
                 )
                 Question(
